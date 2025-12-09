@@ -1,7 +1,13 @@
+import { useState } from 'react'
+
 function App() {
+  const [count, setCount] = useState(0)
+
   return (
     <div>
-      <h2>Hello World</h2>
+      <h1>Hello World</h1>
+      <p>Counter: {count}</p>
+      <button onClick={() => setCount(count + 1)}>Increase</button>
     </div>
   )
 }
